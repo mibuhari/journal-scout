@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Journal Scout, please cite it as below."
 title: "Journal Scout: finding the right journal with publisher finders, open scholarly data and DSPy"
-type: software
+doi: 10.5281/zenodo.25442848type: software
 authors:
   - family-names: Buhari
     given-names: Seyed M
