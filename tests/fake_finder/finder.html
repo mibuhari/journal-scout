@@ -1,0 +1,10 @@
+<html><head><title>Journal Finder</title></head><body>
+<textarea aria-label="Enter your abstract"></textarea>
+<button onclick="go()">Find journals</button><div id="r"></div>
+<script>
+async function go(){
+  const a=document.querySelector('textarea').value;
+  const d=await (await fetch('/api/results.json?q='+encodeURIComponent(a.slice(0,30)))).json();
+  document.getElementById('r').innerHTML=d.data.journals.map(j=>`<div>${j.journalTitle} ${j.issn}</div>`).join('')+'<p>'+'x'.repeat(2500)+'</p>';
+}
+</script></body></html>

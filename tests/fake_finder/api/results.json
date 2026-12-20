@@ -1,0 +1,4 @@
+{"meta":{"tracking":[{"id":1,"name":"ga"}]},"data":{"journals":[
+ {"journalTitle":"Labour Economics","issn":"0927-5371","publisher":{"name":"Elsevier"},"timeToFirstDecision":{"value":3,"unit":"weeks"},"acceptanceRate":"12%","openAccess":"Hybrid","citeScore":4.1,"matchScore":0.92},
+ {"journalTitle":"Economic Modelling","issn":"0264-9993","publisher":{"name":"Elsevier"},"timeToFirstDecision":{"value":20,"unit":"days"},"acceptanceRate":"21%","openAccess":"Subscription","citeScore":7.5,"matchScore":0.80},
+ {"journalTitle":"Journal of Policy Modeling","issn":"0161-8938","publisher":{"name":"Elsevier"},"timeToFirstDecision":{"value":15,"unit":"days"},"acceptanceRate":"14%","openAccess":"Hybrid","citeScore":6.2,"matchScore":0.71}]}}

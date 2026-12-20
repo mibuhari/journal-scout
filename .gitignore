@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.egg-info/
+.pytest_cache/
+programs/
+.venv/
+venv/
+*.checkpoint.jsonl
+*.blocked.csv
+journal_metrics*.csv
+journal_shortlist*.xlsx
+scimagojr*.csv
+*.log
+.DS_Store

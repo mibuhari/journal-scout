@@ -1,0 +1,27 @@
+<html><head><title>IEEE Publication Recommender</title></head><body>
+<h1>Choose a search type and let Publication Recommender do the work!</h1>
+<div><label><input type="radio" name="scope" value="both" checked> Both Periodicals and Conferences</label>
+<label><input type="radio" name="scope" value="per"> Periodicals only</label>
+<label><input type="radio" name="scope" value="conf"> Conferences only</label></div>
+<div class="panel"><label><input type="radio" name="mode" value="kw"> Enter keywords, key phrases, or article title</label><textarea id="kw"></textarea></div>
+<div class="panel"><label><input type="radio" name="mode" value="ex" checked> Extract keywords from your article</label><textarea id="ex"></textarea><button>Add your file</button></div>
+<button id="go" onclick="go()" disabled>Get Recommendation</button><div id="r"></div>
+<script>
+let toggles=0;
+document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',()=>{toggles++;
+  const ex=document.querySelector('input[name=mode][value=ex]').checked;
+  document.getElementById('go').disabled=!(ex && toggles>=2 && document.getElementById('ex').value.length>0);}));
+function go(){
+  window.sent={scope:document.querySelector('input[name=scope]:checked').value,mode:document.querySelector('input[name=mode]:checked').value,
+               ex:document.getElementById('ex').value, kw:document.getElementById('kw').value};
+  document.getElementById('go').innerText='Update Recommendation';
+  const names=['IEEE Transactions on Learning Technologies','IEEE Transactions on Education','IEEE Access'];
+  document.getElementById('r').innerHTML='<h2>Results based on keywords extracted from your article</h2>'+
+    names.map(n=>'<div class=card><h3>'+n+'</h3><p>'+'details '.repeat(60)+'</p></div>').join('')+
+    '<button id=dl onclick="dl()">Download Results</button>';
+}
+function dl(){
+  const csv='Publication Title,ISSN,Impact Factor,Speed to Publication\n"IEEE Transactions on Learning Technologies",1939-1382,4.9,"12 weeks"\n"IEEE Transactions on Education",0018-9359,2.0,"10 weeks"\n"IEEE Access",2169-3536,3.6,"4 weeks"\n';
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download='recommendations.csv'; document.body.appendChild(a); a.click();
+}
+</script></body></html>

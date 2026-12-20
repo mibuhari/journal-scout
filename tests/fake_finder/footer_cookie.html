@@ -1,0 +1,6 @@
+<html><head><title>Journal Finder</title></head><body>
+<textarea aria-label="Enter your abstract"></textarea><button onclick="go()">Find journals</button><div id="r"></div>
+<footer aria-label="cookie and legal"><p>We use cookies to help provide and enhance our service and tailor content.</p>
+<button>Cookie settings</button></footer>
+<script>async function go(){const d=await (await fetch('/api/results.json')).json();document.getElementById('r').innerText=JSON.stringify(d);}</script>
+</body></html>

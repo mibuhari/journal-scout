@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use Journal Scout, please cite it as below."
+title: "Journal Scout: finding the right journal with publisher finders, open scholarly data and DSPy"
+type: software
+authors:
+  - family-names: Buhari
+    given-names: Seyed M
+    affiliation: King Abdulaziz University
+version: 0.1.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/mibuhari/journal-scout"
+url: "https://github.com/mibuhari/journal-scout"
+abstract: >-
+  Journal Scout recommends journals for a manuscript by combining publisher journal finders
+  (Elsevier, Wiley, Springer Nature, IEEE) with OpenAlex and Crossref, enriching candidates with
+  open-access status, APC, SCImago/JCR quartiles, time to first decision, time to acceptance and
+  acceptance rate, each labelled with its source and reliability, and ranking them with an
+  optimizable DSPy program.
+keywords:
+  - journal selection
+  - academic publishing
+  - research tools
+  - DSPy
+  - large language models
+  - OpenAlex
+  - Crossref
+  - open access

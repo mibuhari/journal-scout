@@ -1,0 +1,15 @@
+<html><head><title>Journal Finder | Wiley</title></head><body>
+<header><input placeholder="Search" id="site"></header><h1>Journal Finder</h1>
+<label><input type="radio" name="m" value="kw" checked onchange="show()"> Search by keywords</label>
+<label><input type="radio" name="m" value="ab" onchange="show()"> Match my abstract</label>
+<div id="kwbox"><input placeholder="Enter keywords to find journals" id="kw"><button onclick="kw()">Search</button></div>
+<div id="abbox" style="display:none"><input placeholder="Enter your article title" id="t">
+<textarea placeholder="Paste your abstract" id="a"></textarea><button onclick="go()">Find journals</button></div>
+<div id="r"></div>
+<script>
+function show(){const ab=document.querySelector('input[value=ab]').checked;
+  setTimeout(()=>{document.getElementById('abbox').style.display=ab?'block':'none';document.getElementById('kwbox').style.display=ab?'none':'block';},800);}
+function kw(){document.getElementById('r').innerText='WRONG MODE';}
+async function go(){window.sent={t:document.getElementById('t').value,a:document.getElementById('a').value,kw:document.getElementById('kw').value,site:document.getElementById('site').value};
+  const d=await (await fetch('/api/results.json')).json();document.getElementById('r').innerText=JSON.stringify(d);}
+</script></body></html>

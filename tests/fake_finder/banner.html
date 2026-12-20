@@ -1,0 +1,9 @@
+<html><head><title>Journal and funding finder</title></head><body>
+<dialog open class="cc-banner" style="position:fixed;inset:0;width:100%;height:100%;z-index:9">
+<p>We use essential cookies to make sure the site can function.</p><a href="/privacy">Privacy statement</a>
+<button onclick="this.closest('dialog').remove();window.accepted=true">Accept all cookies</button>
+<button onclick="this.closest('dialog').remove();window.rejected=true">Reject optional cookies</button></dialog>
+<textarea aria-label="Enter a manuscript title, abstract, or keywords"></textarea>
+<button type="submit" onclick="go()">Find journals</button><div id="r"></div>
+<script>async function go(){const d=await (await fetch('/api/results_unicode.json')).json();
+document.getElementById('r').innerText=JSON.stringify(d)+'x'.repeat(2500);}</script></body></html>
