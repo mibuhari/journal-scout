@@ -1,5 +1,8 @@
 # Journal Scout
 
+[![DOI](https://zenodo.org/badge/github/1504076832.svg)](https://doi.org/10.5281/zenodo.25442847)
+
+
 **Where should I submit this paper?** Journal Scout runs your manuscript through several journal finders at once (Elsevier, Wiley, Springer Nature and IEEE, plus OpenAlex and Crossref across all publishers). It merges the suggestions into one list, adds open access, APC, quartile, time to first decision and acceptance rate, and ranks the journals with a [DSPy](https://dspy.ai) program you can optimize. Every number shows where it came from and how far to trust it.
 
 [![Tests](https://github.com/mibuhari/journal-scout/actions/workflows/tests.yml/badge.svg)](https://github.com/mibuhari/journal-scout/actions/workflows/tests.yml)
